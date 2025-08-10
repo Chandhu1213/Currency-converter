@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Currency Converter Pro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="theme-toggle">
+    <button id="themeBtn">🌙 Dark Mode</button>
+  </div>
+
+  <div class="converter">
+    <h1>💱 Currency Converter</h1>
+
+    <div class="amount-section">
+      <input type="number" id="amount" value="1" min="0"/>
+    </div>
+
+    <div class="currency-section">
+      <div class="currency-box">
+        <img id="fromFlag" src="" alt="From Flag"/>
+        <select id="fromCurrency"></select>
+      </div>
+
+      <button id="swapBtn">🔄</button>
+
+      <div class="currency-box">
+        <img id="toFlag" src="" alt="To Flag"/>
+        <select id="toCurrency"></select>
+      </div>
+    </div>
+
+    <div id="result" class="result">Loading...</div>
+    <p class="last-updated" id="lastUpdated"></p>
+  </div>
+
+  <div class="chart-container">
+    <canvas id="historyChart"></canvas>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
